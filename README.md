@@ -1,4 +1,4 @@
-A lightweight, console-based market equilibrium simulator written in C++. This project demonstrates core microeconomic principles—specifically the relationships between supply, demand, and price—through an agent-based modeling approach.
+A lightweight, console-based market equilibrium simulator written in C++. This project demonstrates core microeconomic principles, specifically the relationships between supply, demand, and price through an agent-based modeling approach.
 
 Project Overview
 The simulation models a dynamic marketplace where price fluctuates based on the variance between supply and demand. It serves as a practical implementation of Object-Oriented Programming (OOP) in C++, utilizing classes to manage simulation cycles and economic state.
